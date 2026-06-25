@@ -185,7 +185,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   gap: 24px;
 }
 .header-logo img {
-  height: 52px;
+  height: 150px;
   width: auto;
   display:block;
   background:transparent;
